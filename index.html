@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HopeBridge - Connecting Orphans with Care</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><img src="./Gemini_Generated_Image_58dnzi58dnzi58dn.png" style="width: 100px; height: auto;" alt="Logo"></li>
+            <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+            <li><a href="#enroll" class="nav-link" data-page="enroll">Enroll a Child</a></li>
+            <li><a href="#orphanages" class="nav-link" data-page="orphanages">Orphanages</a></li>
+            <li><a href="#about" class="nav-link" data-page="about">About Us</a></li>
+            <li><a href="#join" class="nav-link" data-page="join">Join Us</a></li>
+            <li><a href="#feedback" class="nav-link" data-page="feedback">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Home Page -->
+        <section id="home" class="active-section">
+            <div class="home-content">
+                <h1>Welcome to Our Child Support & Orphanage Connection Platform</h1>
+                <p>Every child deserves love, care, and the opportunity to grow in a safe and supportive environment.
+                    Our platform is built with a mission to bridge the gap between individuals who want to help children
+                    and orphanages that are dedicated to caring for them. We provide a simple and transparent system
+                    where users can enroll a child's details through our website, and that information is securely
+                    shared with verified orphanages connected to our platform.</p>
+                <div class="quote-box">
+                    <p>"Every child deserves a childhood filled with love, learning, and the promise of a bright
+                        future."</p>
+                </div>
+                <h2>Our Mission</h2>
+                <p>Our mission is to create a digital bridge between communities and orphanages...</p>
+                <h2>How Our Platform Works</h2>
+                <p>Our website provides an easy-to-use system that allows users to enroll or register a child who may
+                    need care...</p>
+                <h3>The process works in a few simple steps:</h3>
+                <p><strong>User Registration or Access</strong> – Users visit the website and access the child
+                    enrollment section.</p>
+                <p><strong>Child Enrollment</strong> – The user enters necessary details about the child, such as name,
+                    age, location, and other relevant information.</p>
+                <p><strong>Secure Data Submission</strong> – The information is securely stored in our system.</p>
+                <p><strong>Notification to Orphanages</strong> – The registered orphanages connected to our platform
+                    receive the child's details.</p>
+                <p><strong>Orphanage Review and Response</strong> – The orphanages review the information and take
+                    necessary action to provide care and support.</p>
+                <p>This system ensures that children in need are quickly connected to organizations that can help them.
+                </p>
+                <h2>Why Our Platform Matters</h2>
+                <p>Many children who need support are often unnoticed due to lack of communication...</p>
+                <h3>Our platform benefits:</h3>
+                <p><strong>Children</strong>, by helping them reach organizations that can provide care and protection.
+                </p>
+                <p><strong>Orphanages</strong>, by giving them access to information about children who may need
+                    assistance.</p>
+                <p><strong>Communities</strong>, by providing a responsible way to help children in difficult
+                    situations.</p>
+                <h2>Transparency and Responsibility</h2>
+                <p>We believe that handling children's information requires the highest level of responsibility...</p>
+                <h2>Supporting a Better Future</h2>
+                <p>Through this platform, we hope to create a community where people can work together to support
+                    vulnerable children...</p>
+                <p>By connecting users with orphanages, we are taking a step toward building a brighter and more hopeful
+                    future for children in need.</p>
+                <h2>Join Us in Making a Difference</h2>
+                <p>Our platform is more than just a website—it is a step toward social responsibility and collective
+                    care...</p>
+                <p>Together, we can ensure that no child is left without care, protection, and hope.</p>
+                <div class="enroll-prompt">
+                    <button class="enroll-btn" id="goToEnrollBtn">Enroll a Child Now →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enroll Page -->
+        <section id="enroll">
+            <div class="enroll-content">
+                <div class="enroll-quote">
+                    <p>"Every child deserves a childhood filled with love, learning, and the promise of a bright
+                        future."</p>
+                </div>
+                <h1>Enroll a Child</h1>
+                <p>Fill in the details below to notify the nearest orphanage about a child in need.</p>
+                <form id="enrollForm">
+                    <div class="form-group">
+                        <label for="name">Child's Name:</label>
+                        <input type="text" id="name" placeholder="Enter child's full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Location:</label>
+                        <input type="text" id="location" placeholder="Enter current location" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" min="0" max="18" placeholder="Enter age" required>
+                    </div>
+                    <button type="submit">Submit Enrollment</button>
+                </form>
+                <div id="enrollmentMessage" class="alert" style="display: none;"></div>
+            </div>
+        </section>
+
+        <!-- Orphanages Page -->
+        <section id="orphanages">
+            <h1>Our Partner Orphanages</h1>
+            <p>These registered orphanages are ready to provide love and care to children in need.</p>
+            <div class="cards-grid" id="orphanagesList">
+                <!-- Orphanages will be loaded here via JavaScript -->
+            </div>
+        </section>
+
+        <!-- About Us Page -->
+        <section id="about">
+            <div class="about-content">
+                <h1>About HopeBridge</h1>
+                <p class="quote">"Every child deserves a childhood filled with love, learning, and the promise of a
+                    bright future."</p>
+                <div class="mission-box">
+                    <h3>Our Mission</h3>
+                    <p>The sole purpose of this website is that we are dedicated to providing a safe, loving, and
+                        nurturing home for orphaned and vulnerable children. Our mission is to break the cycle of
+                        poverty and abuse by providing holistic care, including nutritious food, shelter, education, and
+                        emotional support, ensuring every child can grow with confidence, dignity, and hope.</p>
+                </div>
+                <h2>What We Do</h2>
+                <p>Millions of children in our city are waiting for care. Many orphanages are available, but
+                    communication gaps leave children vulnerable. Our platform was born to bridge this gap, ensuring
+                    that when a child needs a home, the nearest safe, registered orphanage is notified immediately,
+                    offering them a "home" rather than just a roof, where children are cherished.</p>
+                <h2>Our Vision</h2>
+                <p>To create a world where no child is left vulnerable, and every child has the opportunity to thrive,
+                    succeed, and reach their full potential.</p>
+                <h2>Join Us</h2>
+                <p>We invite you to be a part of our journey. Whether through volunteering, sponsoring a child's
+                    education, or donating, your support transforms lives.</p>
+            </div>
+        </section>
+
+        <!-- Join Us / Donation Page -->
+        <section id="join">
+            <div class="join-content">
+                <h1>Join Us in Making a Difference</h1>
+                <p>Your support can transform a child's life. Please log in to make a donation.</p>
+                <div class="login-prompt">
+                    <button class="login-btn" id="loginToDonateBtn">Login to Donate</button>
+                </div>
+                <div id="donationSection" style="display: none;">
+                    <h2>Make a Donation</h2>
+                    <div class="donation-options">
+                        <button class="donation-btn" data-type="food">Donate Food</button>
+                        <button class="donation-btn" data-type="stationary">Donate Stationery</button>
+                        <button class="donation-btn" data-type="clothing">Donate Clothing</button>
+                        <button class="donation-btn" data-type="funds">Donate Funds</button>
+                    </div>
+                    <form id="donationForm" style="display: none;">
+                        <h3 id="donationTypeTitle"></h3>
+                        <div class="form-group">
+                            <label for="donorName">Your Name:</label>
+                            <input type="text" id="donorName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="donorEmail">Email:</label>
+                            <input type="email" id="donorEmail" placeholder="Enter your email" required>
+                        </div>
+                        <div id="fundsFields" style="display: none;">
+                            <div class="form-group">
+                                <label for="amount">Amount ($):</label>
+                                <input type="number" id="amount" min="1" step="0.01" placeholder="Enter amount">
+                            </div>
+                        </div>
+                        <div id="itemFields" style="display: none;">
+                            <div class="form-group">
+                                <label for="quantity">Quantity:</label>
+                                <input type="number" id="quantity" min="1" placeholder="Enter quantity">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (Optional):</label>
+                            <textarea id="message" rows="3" placeholder="Add a personal message..."></textarea>
+                        </div>
+                        <button type="submit">Submit Donation</button>
+                    </form>
+                    <div id="donationMessage" class="alert" style="display: none;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feedback Page -->
+        <section id="feedback">
+            <h1>Feedback</h1>
+            <p>We'd love to hear from you! Please share your thoughts or suggestions.</p>
+            <form id="feedbackForm">
+                <div class="form-group">
+                    <label for="feedbackEmail">Email:</label>
+                    <input type="email" id="feedbackEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment">Comment:</label>
+                    <textarea id="comment" rows="5" placeholder="Share your feedback..." required></textarea>
+                </div>
+                <button type="submit">Submit Feedback</button>
+            </form>
+            <div id="feedbackMessage" class="alert" style="display: none;"></div>
+        </section>
+
+        <!-- Login Page -->
+        <section id="login-page">
+            <div class="login-page">
+                <div class="login-container">
+                    <div class="circles-wrapper">
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                    </div>
+                    <div class="login-box">
+                        <h2>Welcome Back!</h2>
+                        <form id="loginForm">
+                            <div class="input-group">
+                                <input type="email" id="username" placeholder="Email" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="password" id="password" placeholder="Password" required>
+                            </div>
+                            <button type="submit" class="sign-in-btn">Sign In</button>
+                            <div class="links">
+                                <a href="#" id="forgotPassword">Forgot Password?</a>
+                                <a href="#" id="signUp">Sign Up</a>
+                            </div>
+                        </form>
+                        <div class="test-credentials">
+                            <strong>Test Credentials:</strong><br> Use any email and password (min 6 chars)
+                        </div>
+                    </div>
+                </div>
+                <div class="back-link">
+                    <a href="#" id="backToJoinBtn">← Back to Donation Page</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reset Password Page -->
+        <section id="reset-password">
+            <div class="login-page"> <!-- Reuse the same styling as login page -->
+                <div class="login-container">
+                    <div class="circles-wrapper">
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                        <div class="circle"></div>
+                    </div>
+                    <div class="login-box"> <!-- Reuse login box styling -->
+                        <h2>Reset Password</h2>
+                        <p style="margin-bottom: 20px; color: #666;">Enter your new password below.</p>
+                        <form id="resetPasswordForm">
+                            <div class="input-group">
+                                <input type="password" id="newPassword" placeholder="New Password" minlength="6" required>
+                            </div>
+                            <div class="input-group">
+                                <input type="password" id="confirmPassword" placeholder="Confirm Password" minlength="6" required>
+                            </div>
+                            <button type="submit" class="sign-in-btn">Update Password</button>
+                        </form>
+                        <div id="resetMessage" class="alert" style="display: none; margin-top: 15px;"></div>
+                        <div class="back-link" style="margin-top: 20px;">
+                            <a href="#" id="backToLoginFromReset">← Back to Login</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Chatbot Button and Box -->
+    <button class="chat-btn" id="chatToggle">💬</button>
+    <div class="chat-box" id="chatBox">
+        <div class="chat-header">
+            HopeBridge ❤️
+            <div>
+                🌙 <span id="darkBtn" style="cursor:pointer;">Toggle</span>
+                <span id="closeChat" style="cursor:pointer;"> ✖</span>
+            </div>
+        </div>
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div class="chat-body" id="chatBody"></div>
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Type message">
+            <button id="locBtn">📍</button>
+            <button id="photoBtn">📷</button>
+            <button id="sendBtn">➤</button>
+        </div>
+    </div>
+    <input type="file" id="photoInput" style="display:none">
+
+    <!-- Include Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+    <!-- Include Auth.js -->
+    <script src="auth.js"></script>
+    <!-- Add this after including auth.js -->
+    <script>
+        // Handle email confirmation redirect
+        (function() {
+            // Check if this is a confirmation redirect
+            if (window.location.hash && window.location.hash.includes('access_token')) {
+                console.log("Email confirmation detected");
+                
+                // Show a loading message
+                const container = document.querySelector('.container');
+                if (container) {
+                    container.innerHTML = `
+                        <div style="text-align: center; padding: 50px;">
+                            <h2>Confirming your email...</h2>
+                            <p>Please wait while we complete the confirmation process.</p>
+                            <div class="loading-spinner" style="margin: 30px auto; width: 50px; height: 50px; border: 5px solid #f3f3f3; border-top: 5px solid #cddc39; border-radius: 50%; animation: spin 1s linear infinite;"></div>
+                        </div>
+                        <style>
+                            @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+                        </style>
+                    `;
+                }
+            }
+        })();
+    </script>
+    <!-- Main Application JavaScript -->
+    <script>
+        // Wait for DOM to be ready
+        document.addEventListener("DOMContentLoaded", function() {
+            console.log("DOM loaded, initializing application...");
+            
+            // Make sure Auth is available
+            if (typeof Auth === 'undefined') {
+                console.error("Auth module not loaded!");
+                return;
+            }
+            
+            // Add this at the beginning of your DOMContentLoaded function
+            // Check for hash and handle confirmation
+            if (window.location.hash && window.location.hash.includes('access_token')) {
+                console.log("Processing email confirmation...");
+                
+                // Give Supabase time to process
+                setTimeout(() => {
+                    // The auth state change will handle the rest
+                    if (Auth.getCurrentUser()) {
+                        alert('Email confirmed successfully! You are now logged in.');
+                        showSection('home');
+                    }
+                }, 2000);
+            }
+
+
+// ============== RESET PASSWORD HANDLERS ==============
+
+// Check for password recovery on page load
+(function checkForPasswordRecovery() {
+    if (window.location.hash && window.location.hash.includes('type=recovery')) {
+        console.log("Password recovery detected on page load");
+        // Small delay to ensure DOM is ready
+        setTimeout(() => {
+            if (typeof showSection === 'function') {
+                showSection('reset-password');
+            }
+        }, 500);
+    }
+})();
+
+// Reset password form handler
+const resetPasswordForm = document.getElementById("resetPasswordForm");
+if (resetPasswordForm) {
+    resetPasswordForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        
+        const newPassword = document.getElementById("newPassword").value;
+        const confirmPassword = document.getElementById("confirmPassword").value;
+        
+        if (newPassword !== confirmPassword) {
+            showMessage(document.getElementById("resetMessage"), "Passwords don't match!", "error");
+            return;
+        }
+        
+        if (newPassword.length < 6) {
+            showMessage(document.getElementById("resetMessage"), "Password must be at least 6 characters!", "error");
+            return;
+        }
+        
+        // Show loading
+        const submitBtn = resetPasswordForm.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = "Updating...";
+        submitBtn.disabled = true;
+        
+        const result = await Auth.updatePassword(newPassword);
+        
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+        
+        if (result.success) {
+            showMessage(document.getElementById("resetMessage"), result.message, "success");
+            // Clear hash from URL
+            window.history.replaceState(null, '', window.location.pathname);
+            
+            // Redirect to login after 2 seconds
+            setTimeout(() => {
+                showSection('login-page');
+            }, 2000);
+        } else {
+            showMessage(document.getElementById("resetMessage"), "Failed: " + result.error, "error");
+        }
+    });
+}
+
+// Back to login from reset page
+const backToLoginFromReset = document.getElementById("backToLoginFromReset");
+if (backToLoginFromReset) {
+    backToLoginFromReset.addEventListener("click", (e) => {
+        e.preventDefault();
+        window.history.replaceState(null, '', window.location.pathname);
+        showSection('login-page');
+    });
+}
+
+// Also check when URL changes (for hash changes)
+window.addEventListener('hashchange', function() {
+    if (window.location.hash && window.location.hash.includes('type=recovery')) {
+        console.log("Password recovery detected on hash change");
+        showSection('reset-password');
+    }
+});
+
+
+
+            // Initialize Auth
+            Auth.init();
+            
+            // ============== GLOBAL VARIABLES ==============
+            const navLinks = document.querySelectorAll(".nav-link");
+            const sections = document.querySelectorAll("section");
+            let currentUser = null;
+            let currentDonationType = null;
+            
+            // Orphanages data
+            const orphanages = [
+                {
+                    name: "Aman Vedika",
+                    location: "Hyderabad, Telangana",
+                    image: "https://imgs.search.brave.com/uVxaZHXCYXI1AOwBQYWht9Ovbrks4jjjz5zENR-ckgY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9hYmFuZG9uZWQt/Y2hpbGQtb3JwaGFu/YWdlLWNvbmNlcHRw/c3ljaG9sb2dpY2Fs/LXRyYXVtYV8yMTc0/NjgtOTMxMC5qcGc_/c2VtdD1haXNfaHli/cmlkJnc9NzQwJnE9/ODA",
+                    link: "https://amanvedika.org/",
+                    description: "Providing care, education, and rehabilitation for orphaned and abandoned children. Facilities include shelter, nutritious food, medical care, and educational support."
+                },
+                {
+                    name: "Don Bosco Navajeevan Child Care Centre",
+                    location: "New Bhoiguda, Bhoiguda, Secunderabad - 500003",
+                    image: "https://images.unsplash.com/photo-1594708767771-a7502209ff51?w=400&h=300&fit=crop",
+                    link: "https://dbnjhyd.org/",
+                    description: "Comprehensive care facility offering shelter, education, vocational training, healthcare, and counseling services for children in need."
+                },
+                {
+                    name: "Anuraag Human Service",
+                    location: "Hyderabad, Telangana",
+                    image: "https://imgs.search.brave.com/F6Lm2XG2iPBVCgg1VB5Ke0K6kJxbWknMhfr63vxhoSM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzUwLzM3/L2I1LzUwMzdiNTM1/NDNiYWJhMjg0NWE4/MzdlZTc4ODFlMWYw/LmpwZw",
+                    link: "https://www.anuraaghumanservice.org/",
+                    description: "Dedicated to the welfare of orphaned children with facilities including residential care, formal education, skill development programs, and healthcare support."
+                },
+                {
+                    name: "K.G.N.M. Trust (Delhi)",
+                    location: "Delhi NCR",
+                    image: "https://imgs.search.brave.com/z_p4b2_JgfPKTtJyRE7G8qWtKc41SQsIbb2TL6G23ok/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y29tcGFzc2lvbnVr/Lm9yZy9fbmV4dC9p/bWFnZS8_dXJsPWh0/dHBzOi8vaW1hZ2Vz/LmV1LmN0ZmFzc2V0/cy5uZXQvOG43aTdu/ODg3bDJlLzRWR0s2/aWNhYkZDOVRYa0VR/ZXVQc0UvMjZmYWNk/MmQ5ZWMzNTgwMmEz/YjRiMDk0YmRjZDJl/MGIvMzUtQ2hpbGRy/ZW4tUXVvdGVzLTMu/cG5nJnc9MjA0OCZx/PTc1",
+                    link: "https://kgnmtdelhi.in/",
+                    description: "Providing holistic care including shelter, education, nutrition, medical facilities, and emotional support to orphaned and underprivileged children."
+                },
+                {
+                    name: "Aadarana",
+                    location: "Hyderabad, Telangana",
+                    image: "https://imgs.search.brave.com/6-uFSyvJLXkA_bYzTOJsd6boPmiqw96UVKwCDogeozI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzdkLzI5/LzliLzdkMjk5YmRk/MTBhZTZlMGVjMGNj/YTgzZTY5YTJmYjBk/LmpwZw",
+                    link: "https://aadarana.org/history/",
+                    description: "Committed to child welfare with facilities including residential care, quality education, healthcare, nutritious meals, and personality development programs."
+                },
+                {
+                    name: "Cherish Foundation",
+                    location: "Multiple locations across India",
+                    image: "https://imgs.search.brave.com/LjC5Ain4uLz_vv6KFE8gRb4ky3HtMNdpJduKzzmQ4R4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2M0L2U2/LzM1L2M0ZTYzNWVj/Yjg5YjVlZDQ4NDRm/MDg3ZGNhNjU4MGIx/LmpwZw",
+                    link: "https://www.cherish-foundation.org/",
+                    description: "Working for orphaned and abandoned children through shelters, educational support, healthcare initiatives, and community-based rehabilitation programs."
+                }
+            ];
+            
+            // ============== HELPER FUNCTIONS ==============
+            
+            // Function to show sections
+            function showSection(sectionId) {
+                console.log("Showing section:", sectionId);
+                
+                sections.forEach(section => {
+                    section.classList.remove("active-section");
+                });
+
+                const targetSection = document.getElementById(sectionId);
+                if (targetSection) {
+                    targetSection.classList.add("active-section");
+                }
+
+                navLinks.forEach(link => {
+                    link.classList.remove("active");
+                    if (link.dataset.page === sectionId) {
+                        link.classList.add("active");
+                    }
+                });
+            }
+
+            // Function to show messages
+            function showMessage(element, text, type) {
+                if (!element) return;
+                element.textContent = text;
+                element.className = `alert alert-${type}`;
+                element.style.display = "block";
+
+                setTimeout(() => {
+                    element.style.display = "none";
+                }, 5000);
+            }
+
+            // Function to load orphanages
+            function loadOrphanages() {
+                const container = document.getElementById("orphanagesList");
+                if (!container) return;
+
+                container.innerHTML = "";
+
+                orphanages.forEach(orphanage => {
+                    const card = document.createElement("div");
+                    card.className = "card";
+
+                    card.innerHTML = `
+                        <img src="${orphanage.image}" alt="${orphanage.name}">
+                        <div class="card-content">
+                            <h3>${orphanage.name}</h3>
+                            <p><strong>Location:</strong> ${orphanage.location}</p>
+                            <p>${orphanage.description}</p>
+                            <a href="${orphanage.link}" target="_blank" rel="noopener noreferrer">Visit Website →</a>
+                        </div>
+                    `;
+
+                    container.appendChild(card);
+                });
+            }
+            
+            // ============== AUTH STATE MANAGEMENT ==============
+            
+            // Listen for auth state changes
+            Auth.onAuthChange((user) => {
+                console.log("Auth state changed:", user ? "logged in" : "logged out");
+                
+                const donationSection = document.getElementById("donationSection");
+                const loginBtn = document.getElementById("loginToDonateBtn");
+                
+                if (user) {
+                    // User is logged in
+                    currentUser = { 
+                        name: user.user_metadata?.full_name || user.email, 
+                        email: user.email 
+                    };
+                    
+                    if (donationSection) donationSection.style.display = "block";
+                    if (loginBtn) loginBtn.style.display = "none";
+                    
+                    // Update logout button if it exists
+                    const logoutBtn = document.getElementById("logoutBtn");
+                    if (logoutBtn) logoutBtn.style.display = "block";
+                } else {
+                    // User is logged out
+                    currentUser = null;
+                    
+                    if (donationSection) donationSection.style.display = "none";
+                    if (loginBtn) loginBtn.style.display = "inline-block";
+                    
+                    // Update logout button if it exists
+                    const logoutBtn = document.getElementById("logoutBtn");
+                    if (logoutBtn) logoutBtn.style.display = "none";
+                }
+            });
+            
+            // ============== NAVIGATION ==============
+            
+            // Navigation links
+            navLinks.forEach(link => {
+                link.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    const pageId = link.dataset.page;
+                    showSection(pageId);
+                });
+            });
+
+            // Enroll button
+            const goToEnrollBtn = document.getElementById("goToEnrollBtn");
+            if (goToEnrollBtn) {
+                goToEnrollBtn.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    showSection("enroll");
+                });
+            }
+
+            // Login to Donate button
+            const loginToDonateBtn = document.getElementById("loginToDonateBtn");
+            if (loginToDonateBtn) {
+                loginToDonateBtn.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    showSection("login-page");
+                });
+            }
+
+            // Back to Join button
+            const backToJoinBtn = document.getElementById("backToJoinBtn");
+            if (backToJoinBtn) {
+                backToJoinBtn.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    showSection("join");
+                });
+            }
+
+            // Load orphanages
+            loadOrphanages();
+            
+            // ============== LOGIN FORM ==============
+            
+            // Login Form Handler
+const loginForm = document.getElementById("loginForm");
+if (loginForm) {
+    loginForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const email = document.getElementById("username").value.trim();
+        const password = document.getElementById("password").value;
+
+        // Show loading state
+        const submitBtn = loginForm.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = "Signing in...";
+        submitBtn.disabled = true;
+
+        // Attempt sign in
+        const result = await Auth.signIn(email, password);
+
+        // Reset button
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+
+        if (result.success) {
+            alert("Login successful! Welcome back!");
+            showSection("join");
+            loginForm.reset();
+        } else {
+            if (result.needsConfirmation) {
+                // Ask if user wants to resend confirmation
+                if (confirm(result.error + "\n\nWould you like to resend the confirmation email?")) {
+                    const resendResult = await Auth.resendConfirmation(email);
+                    alert(resendResult.message);
+                }
+            } else {
+                alert("Login failed: " + result.error);
+            }
+        }
+    });
+}
+
+// Updated Sign Up handler
+const signUpLink = document.getElementById("signUp");
+if (signUpLink) {
+    signUpLink.addEventListener("click", async (e) => {
+        e.preventDefault();
+        
+        const email = prompt("Enter your email address:");
+        if (!email) return;
+        
+        const password = prompt("Enter your password (minimum 6 characters):");
+        if (!password) return;
+        
+        const fullName = prompt("Enter your full name:", email.split('@')[0]);
+        
+        const result = await Auth.signUp(email, password, { full_name: fullName });
+        
+        if (result.success) {
+            if (result.needsConfirmation) {
+                alert(result.message + "\n\nPlease check your email (including spam folder) to confirm your account before logging in.");
+            } else {
+                alert(result.message);
+            }
+        } else {
+            alert("Sign up failed: " + result.error);
+        }
+    });
+}
+            // ============== FORGOT PASSWORD ==============
+            
+            const forgotPassword = document.getElementById("forgotPassword");
+            if (forgotPassword) {
+                forgotPassword.addEventListener("click", async (e) => {
+                    e.preventDefault();
+                    
+                    const email = prompt("Enter your email address to reset password:");
+                    if (!email) return;
+                    
+                    const result = await Auth.resetPassword(email);
+                    
+                    if (result.success) {
+                        alert(result.message);
+                    } else {
+                        alert("Failed to send reset email: " + result.error);
+                    }
+                });
+            }
+            
+            // ============== ENROLLMENT FORM ==============
+            
+            const enrollForm = document.getElementById("enrollForm");
+            if (enrollForm) {
+                enrollForm.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+
+                    const name = document.getElementById("name").value.trim();
+                    const location = document.getElementById("location").value.trim();
+                    const age = parseInt(document.getElementById("age").value);
+
+                    try {
+                        const { error } = await Auth.supabase
+                            .from("enrollments")
+                            .insert([{ name, location, age }]);
+
+                        const messageDiv = document.getElementById("enrollmentMessage");
+
+                        if (error) {
+                            console.error("Supabase Error:", error);
+                            showMessage(messageDiv, "Error submitting enrollment: " + error.message, "error");
+                        } else {
+                            showMessage(messageDiv, "Nearest orphanage has been notified successfully!", "success");
+                            enrollForm.reset();
+                        }
+                    } catch (err) {
+                        console.error("Connection Error:", err);
+                        showMessage(document.getElementById("enrollmentMessage"), "Network error: Unable to connect to database", "error");
+                    }
+                });
+            }
+            
+            // ============== DONATION BUTTONS ==============
+            
+            const donationBtns = document.querySelectorAll(".donation-btn");
+            donationBtns.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    if (!currentUser) {
+                        alert("Please login first to donate!");
+                        showSection("login-page");
+                        return;
+                    }
+
+                    currentDonationType = btn.dataset.type;
+                    const form = document.getElementById("donationForm");
+                    const title = document.getElementById("donationTypeTitle");
+                    const fundsFields = document.getElementById("fundsFields");
+                    const itemFields = document.getElementById("itemFields");
+
+                    title.textContent = `Donate ${currentDonationType.charAt(0).toUpperCase() + currentDonationType.slice(1)}`;
+
+                    if (currentDonationType === "funds") {
+                        fundsFields.style.display = "block";
+                        itemFields.style.display = "none";
+                    } else {
+                        fundsFields.style.display = "none";
+                        itemFields.style.display = "block";
+                    }
+
+                    form.style.display = "block";
+                });
+            });
+            
+            // ============== DONATION FORM ==============
+            
+            const donationForm = document.getElementById("donationForm");
+            if (donationForm) {
+                donationForm.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+
+                    const donorName = document.getElementById("donorName").value.trim();
+                    const donorEmail = document.getElementById("donorEmail").value.trim();
+                    const message = document.getElementById("message").value.trim();
+
+                    let donation = {
+                        donor_name: donorName,
+                        donor_email: donorEmail,
+                        donation_type: currentDonationType,
+                        message: message || null
+                    };
+
+                    if (currentDonationType === "funds") {
+                        donation.amount = parseFloat(document.getElementById("amount").value);
+                        donation.quantity = null;
+                    } else {
+                        donation.quantity = parseInt(document.getElementById("quantity").value);
+                        donation.amount = null;
+                    }
+
+                    try {
+                        const { error } = await Auth.supabase
+                            .from("donations")
+                            .insert([donation]);
+
+                        const messageDiv = document.getElementById("donationMessage");
+
+                        if (error) {
+                            console.error("Donation Error:", error);
+                            showMessage(messageDiv, "Error submitting donation: " + error.message, "error");
+                        } else {
+                            showMessage(messageDiv, "Thank you for your donation!", "success");
+                            donationForm.reset();
+                            donationForm.style.display = "none";
+                        }
+                    } catch (err) {
+                        console.error("Donation Error:", err);
+                        showMessage(document.getElementById("donationMessage"), "Error submitting donation", "error");
+                    }
+                });
+            }
+            
+            // ============== FEEDBACK FORM ==============
+            
+            const feedbackForm = document.getElementById("feedbackForm");
+            if (feedbackForm) {
+                feedbackForm.addEventListener("submit", async (e) => {
+                    e.preventDefault();
+
+                    const email = document.getElementById("feedbackEmail").value.trim();
+                    const comment = document.getElementById("comment").value.trim();
+
+                    try {
+                        const { error } = await Auth.supabase
+                            .from("feedback")
+                            .insert([{ email, comment }]);
+
+                        const messageDiv = document.getElementById("feedbackMessage");
+
+                        if (error) {
+                            console.error("Feedback Error:", error);
+                            showMessage(messageDiv, "Error submitting feedback: " + error.message, "error");
+                        } else {
+                            showMessage(messageDiv, "Thank you for your feedback!", "success");
+                            feedbackForm.reset();
+                        }
+                    } catch (err) {
+                        console.error("Feedback Error:", err);
+                        showMessage(document.getElementById("feedbackMessage"), "Error submitting feedback", "error");
+                    }
+                });
+            }
+            
+            // ============== LOGOUT BUTTON ==============
+            
+            // Add logout button to navigation
+            function addLogoutButton() {
+                const nav = document.querySelector('nav ul');
+                if (nav && !document.getElementById('logoutBtn')) {
+                    const logoutLi = document.createElement('li');
+                    const logoutLink = document.createElement('a');
+                    logoutLink.href = '#';
+                    logoutLink.id = 'logoutBtn';
+                    logoutLink.textContent = 'Logout';
+                    logoutLink.style.display = 'none';
+                    
+                    logoutLink.addEventListener('click', async (e) => {
+                        e.preventDefault();
+                        const result = await Auth.signOut();
+                        if (result.success) {
+                            alert('Logged out successfully!');
+                            showSection('home');
+                        }
+                    });
+                    
+                    logoutLi.appendChild(logoutLink);
+                    nav.appendChild(logoutLi);
+                    
+                    // Show/hide based on auth state
+                    if (currentUser) {
+                        logoutLink.style.display = 'block';
+                    }
+                }
+            }
+            
+            addLogoutButton();
+            
+            console.log("Application initialized successfully");
+        });
+    </script>
+
+    <!-- Chatbot JavaScript -->
+    <script>
+        const HopeBridgeChatbot = (function () {
+            let reportStep = 0, reportData = {}, userName = "";
+            const chatBox = document.getElementById("chatBox"), chatBody = document.getElementById("chatBody"), input = document.getElementById("userInput"), progressBar = document.getElementById("progressBar");
+
+            function init() {
+                const chatToggle = document.getElementById("chatToggle");
+                const closeChat = document.getElementById("closeChat");
+                const darkBtn = document.getElementById("darkBtn");
+                const sendBtn = document.getElementById("sendBtn");
+                const locBtn = document.getElementById("locBtn");
+                const photoBtn = document.getElementById("photoBtn");
+                const photoInput = document.getElementById("photoInput");
+                
+                if (chatToggle) chatToggle.onclick = () => toggle(true);
+                if (closeChat) closeChat.onclick = () => toggle(false);
+                if (darkBtn) darkBtn.onclick = () => document.body.classList.toggle("dark");
+                if (sendBtn) sendBtn.onclick = send;
+                if (locBtn) locBtn.onclick = locationShare;
+                if (photoBtn) photoBtn.onclick = () => photoInput.click();
+                if (photoInput) photoInput.onchange = () => bot("Photo uploaded successfully 📷");
+                if (input) input.addEventListener("keypress", e => { if (e.key === "Enter") send(); });
+            }
+
+            function toggle(open) {
+                if (!chatBox) return;
+                chatBox.style.display = open ? "flex" : "none";
+
+                if (open) {
+                    resetChat();
+                    showWelcomeScreen();
+                }
+            }
+
+            function resetChat() {
+                if (chatBody) chatBody.innerHTML = "";
+                reportStep = 0;
+                reportData = {};
+                userName = "";
+                if (progressBar) progressBar.style.width = "0%";
+            }
+
+            function showWelcomeScreen() {
+                display("bot", "Hello 👋 Welcome to HopeBridge.");
+                addQuickQuestions();
+            }
+
+            function time() { let d = new Date(); return d.getHours() + ":" + String(d.getMinutes()).padStart(2, "0"); }
+
+            function display(type, text, t = time()) {
+                if (!chatBody) return;
+                let div = document.createElement("div");
+                div.className = "message";
+                div.innerHTML = type === "bot" ? `<div class="bot-msg">${text}</div><div class="time">${t}</div>` : `<div class="user-msg">${text}</div><div class="time">${t}</div>`;
+                chatBody.appendChild(div);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }
+
+            function typing(callback) {
+                if (!chatBody) return;
+                let t = document.createElement("div");
+                t.className = "typing";
+                t.innerText = "Typing...";
+                chatBody.appendChild(t);
+                chatBody.scrollTop = chatBody.scrollHeight;
+                setTimeout(() => { 
+                    if (chatBody && t.parentNode) chatBody.removeChild(t); 
+                    callback(); 
+                }, 800);
+            }
+
+            function bot(text) {
+                typing(() => display("bot", text));
+            }
+
+            function send() {
+                if (!input) return;
+                let msg = input.value.trim();
+                if (!msg) return;
+                display("user", msg);
+                input.value = "";
+                process(msg.toLowerCase());
+            }
+
+            function process(text) {
+                if (text.includes("my name is")) {
+                    userName = text.split("my name is")[1].trim();
+                    bot("Nice to meet you " + userName + " 😊");
+                }
+                else if (text.includes("report")) {
+                    reportStep = 1;
+                    if (progressBar) progressBar.style.width = "20%";
+                    bot("Please enter age of child:");
+                }
+                else if (reportStep === 1) {
+                    reportData.age = text;
+                    reportStep = 2;
+                    if (progressBar) progressBar.style.width = "40%";
+                    bot("Enter gender:");
+                }
+                else if (reportStep === 2) {
+                    reportData.gender = text;
+                    reportStep = 3;
+                    if (progressBar) progressBar.style.width = "60%";
+                    bot("Describe condition:");
+                }
+                else if (reportStep === 3) {
+                    reportData.condition = text;
+                    reportStep = 4;
+                    if (progressBar) progressBar.style.width = "80%";
+                    bot("Share location using 📍");
+                }
+                else if (text.includes("food") || text.includes("hungry")) {
+                    bot("You can give bananas, rice, bread and clean water.");
+                    bot("Avoid spicy or expired food.");
+                }
+                else if (text.includes("medical") || text.includes("injury") || text.includes("sick")) {
+                    bot("Keep the child hydrated.");
+                    bot("Clean minor wounds with water.");
+                    bot("For serious condition call emergency services.");
+                }
+                else if (text.includes("donate")) {
+                    bot("Thank you for your kindness ❤️");
+                    bot("You can donate through our official website.");
+                }
+                else if (text.includes("volunteer")) {
+                    bot("That's wonderful 🙌 Register in our Volunteer section.");
+                }
+                else if (text.includes("contact")) {
+                    bot("Email: support@hopebridge.org");
+                    bot("Helpline: +91-9876543210");
+                }
+                else if (text.includes("safe")) {
+                    bot("Yes ✅ All reports are confidential.");
+                }
+                else if (text.includes("emergency")) {
+                    bot("🚨 Call local emergency services immediately.");
+                }
+                else if (text.includes("hi") || text.includes("hello")) {
+                    bot("Hello " + (userName || "") + " 😊 How can I assist you?");
+                }
+                else {
+                    bot("Thank you " + (userName || "") + " 🙏 Our team will assist you shortly.");
+                }
+            }
+
+            function locationShare() {
+                if (!navigator.geolocation) {
+                    bot("Geolocation is not supported by your browser.");
+                    return;
+                }
+                navigator.geolocation.getCurrentPosition(pos => {
+                    display("user", "📍 Location shared");
+                    if (progressBar) progressBar.style.width = "100%";
+                    bot("Location received 📍 Thank you.");
+                }, () => {
+                    bot("Could not get location. Please check permissions.");
+                });
+            }
+
+            function addQuickQuestions() {
+                if (!chatBody) return;
+                const questions = ["Report a child", "Food help", "Medical help", "Donate", "Is it safe?"];
+
+                let buttonContainer = document.createElement("div");
+                buttonContainer.style.display = "flex";
+                buttonContainer.style.flexWrap = "wrap";
+                buttonContainer.style.gap = "8px";
+                buttonContainer.style.margin = "10px 0";
+                buttonContainer.style.justifyContent = "center";
+
+                questions.forEach(q => {
+                    let b = document.createElement("button");
+                    b.className = "quick-btn";
+                    b.innerText = q;
+                    b.style.margin = "0";
+                    b.style.padding = "8px 15px";
+                    b.style.border = "2px solid #1a1a1a";
+                    b.style.backgroundColor = "#ffffff";
+                    b.style.color = "#1a1a1a";
+                    b.style.borderRadius = "4px";
+                    b.style.cursor = "pointer";
+                    b.style.fontWeight = "600";
+                    b.style.fontSize = "0.95rem";
+                    b.style.transition = "all 0.3s ease";
+
+                    b.onmouseover = function () {
+                        this.style.backgroundColor = "#cddc39";
+                        this.style.borderColor = "#cddc39";
+                    };
+
+                    b.onmouseout = function () {
+                        this.style.backgroundColor = "#ffffff";
+                        this.style.borderColor = "#1a1a1a";
+                    };
+
+                    b.onclick = () => {
+                        if (input) {
+                            input.value = q;
+                            send();
+                        }
+                    };
+
+                    buttonContainer.appendChild(b);
+                });
+
+                chatBody.appendChild(buttonContainer);
+                chatBody.scrollTop = chatBody.scrollHeight;
+            }
+
+            return { init };
+        })();
+
+        // Initialize chatbot
+        document.addEventListener('DOMContentLoaded', function() {
+            HopeBridgeChatbot.init();
+        });
+    </script>
+</body>
+
+</html>
